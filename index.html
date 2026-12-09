@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11152d">
+    <title>Corrida Neon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <main class="jogo">
+      <header class="cabecalho">
+        <div>
+          <p class="etiqueta">CORRIDA INFINITA</p>
+          <h1>Corrida <span>Neon</span></h1>
+        </div>
+        <p class="subtitulo">Desvie, salte e deslize. Até onde você chega?</p>
+      </header>
+
+      <section class="placar" aria-label="Placar">
+        <div class="estatistica">
+          <span class="rotulo">PONTOS</span>
+          <output class="numero" id="pontos" aria-live="polite">0</output>
+        </div>
+        <div class="estatistica">
+          <span class="rotulo">ESTRELAS</span>
+          <output class="numero estrelas" id="estrelas">0</output>
+        </div>
+        <div class="estatistica">
+          <span class="rotulo">RECORDE</span>
+          <output class="numero" id="recorde">0</output>
+        </div>
+      </section>
+
+      <div class="tela-jogo">
+        <canvas id="jogo-canvas" aria-label="Jogo de corrida em três pistas">
+          Seu navegador não oferece suporte ao jogo.
+        </canvas>
+
+        <section class="tela-inicial" id="tela-inicial" aria-labelledby="titulo-tela">
+          <p class="etiqueta" id="chamada-tela">PRONTO?</p>
+          <h2 id="titulo-tela">A cidade é sua pista!</h2>
+          <p class="texto-tela" id="texto-tela">
+            Desvie das caixas, salte as barreiras, deslize sob os letreiros e pegue estrelas.
+          </p>
+          <div class="instrucoes">
+            <span><kbd>A</kbd> <kbd>D</kbd> trocar de pista</span>
+            <span><kbd>W</kbd> saltar</span>
+            <span><kbd>S</kbd> deslizar</span>
+          </div>
+          <button class="botao-comecar" id="comecar" type="button">Começar corrida</button>
+        </section>
+      </div>
+
+      <nav class="controles-toque" aria-label="Controles do jogo">
+        <button type="button" data-acao="esquerda" aria-label="Mover para a esquerda">←</button>
+        <button type="button" data-acao="salto" aria-label="Saltar">↑ <span>Salto</span></button>
+        <button type="button" data-acao="deslize" aria-label="Deslizar">↓ <span>Deslize</span></button>
+        <button type="button" data-acao="direita" aria-label="Mover para a direita">→</button>
+      </nav>
+
+      <p class="dica">Dica: você também pode usar as setas do teclado.</p>
+    </main>
+  </body>
+</html>
